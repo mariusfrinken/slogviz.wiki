@@ -1,0 +1,8 @@
+Welcome to the slogviz wiki!
+This is my first Python and github project, so please contact me if you have any questions or suggestions:
+``marius.frinken<at>fau.de``
+
+
+Style
+############################ 
+In this project, I used *tabs* for indentation. As one of my professor likes to say "I don't believe in numbers greater than 3", I personally find it irritating to see multiple spaces instead of one tab symbol in my code.
