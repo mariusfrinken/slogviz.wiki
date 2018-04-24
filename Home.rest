@@ -1,7 +1,13 @@
 Welcome to the slogviz wiki!
+
 This is my first Python and github project, so please contact me if you have any questions or suggestions:
 ``marius.frinken<at>fau.de``
 
+
+Windows 10:
+
+On how to enable ANSI Terminal Control: `See this superuser answer
+<https://superuser.com/a/1300251>`_.
 
 Style
 ############################ 
