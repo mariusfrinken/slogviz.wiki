@@ -3,6 +3,7 @@ Welcome to the slogviz wiki!
 This is my first Python and github project, so please contact me if you have any questions or suggestions:
 ``marius.frinken<at>fau.de``
 
+The master branch shall always be a stable release! 
 
 Windows 10:
 
