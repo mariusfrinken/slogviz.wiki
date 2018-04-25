@@ -5,3 +5,5 @@ On the X-axis, the timestamps of log file entries are displayed and the sequenti
 The colors chosen for this visualization are blue for data points and red for the connecting line, so that it is easy to distinguish between the markers and the lines. When the optional ``-r`` argument is used, the title of the plot and the title of the Y-axis change in order to indicate that the plot does not include all original log file entries anymore.
 
 .. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot2.png
+
+s
