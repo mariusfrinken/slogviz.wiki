@@ -1,6 +1,6 @@
 This plot is a slightly altered version of the **single timeline** plot. In this graphical representation of a log file, the data points are colored respectively to the ``source`` attribute of the related log file entry. 
 
-.. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/menu.png
+.. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot3.png
 
 As it is clearly visible, this initially results in a very big amount of different colors.
 
