@@ -1,0 +1,10 @@
+This plot is a slightly altered version of the **single timeline** plot. In this graphical representation of a log file, the data points are colored respectively to the ``source`` attribute of the related log file entry. 
+
+.. image: 
+
+As it is clearly visible, this initially results in a very big amount of different colors.
+
+In order to have enough colors to display, a continuous mapping of colors to sources was used. As shown in the example, this may result in many colors that are different in theory, but may be perceived as the same, depending on the human observer. This technique was chosen, because it still ensures that no color is repeated, as it would be the case when a discrete mapping of single colors were deployed.
+
+A problem with this visualization is the overlapping of data points as already described above. The two solutions, to either draw the data points in the order of most frequent to least frequent source or the reverse of that, are implemented by sorting the data before plotting it and they are selectable by the user.
+
