@@ -1,0 +1,3 @@
+This plot displays the timestamps of entries on the X-axis and all loaded log files are split to different heights on the Y-axis. This results in a well structured overview of all loaded log files.
+
+.. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot7.png
