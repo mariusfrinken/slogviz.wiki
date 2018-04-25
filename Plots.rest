@@ -1,4 +1,6 @@
 Here is a list of plots that can be created by SLogVIZ.
-p1_
+
+1. p1_
+2.
 
 .. _p1: https://github.com/mariusfrinken/slogviz/wiki/Single-timeline
