@@ -3,11 +3,12 @@ Here is a list of plots that can be created by SLogVIZ.
 1. p1_
 2. p2_
 3. p3_
-4. p4_
+4. `Multiple Timeline 
+<https://github.com/mariusfrinken/slogviz/wiki/Multiple-Timeline>`_
 5. `Timeline Overview
 <https://github.com/mariusfrinken/slogviz/wiki/Timeline-Overview>`_
 
 .. _p1: https://github.com/mariusfrinken/slogviz/wiki/Single-timeline
 .. _p2: https://github.com/mariusfrinken/slogviz/wiki/Single-timeline,-colorcoded-by-source
 .. _p3: https://github.com/mariusfrinken/slogviz/wiki/Single-bar-chart
-.. _p4: https://github.com/mariusfrinken/slogviz/wiki/Multiple-timeline
+
