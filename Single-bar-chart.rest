@@ -1,0 +1,5 @@
+In this plot, the timestamps of log entries are displayed on the X-axis, while the Y-axis is used to indicate the amount of entries. The data is visualized in the form of bars.
+
+.. image: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot4.png
+
+This plots obviously depends on the size of the time frames, in which the entries are counted. SLogViz prompts the user for a size of these frames in seconds, before visualizing.
