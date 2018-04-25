@@ -5,7 +5,7 @@ This is my first Python and github project, so please contact me if you have any
 
 The master branch shall always be a stable release! 
 
-For a detailed list of plots and examples, see `Plots
+For a detailed list of plots and examples, see the `Plots wiki page
 <https://github.com/mariusfrinken/slogviz/wiki/Plots>`_.
 
 The interactivity of the main loop of SLogVIZ is achieved with ANSI Control Sequences. Unfortunately this feature is not supported by Windows. Therefore, all printed symbols can not be erased on Windows.
