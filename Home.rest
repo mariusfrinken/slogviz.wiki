@@ -6,7 +6,7 @@ This is my first Python and github project, so please contact me if you have any
 The master branch shall always be a stable release! 
 
 
-The interactivity of the main loop of SLogVIZ is achieved with ANSI Control Sequences. Unfortunately this featur is not supported by Windows. Therefore, all printed symbols can not be erased on Windows.
+The interactivity of the main loop of SLogVIZ is achieved with ANSI Control Sequences. Unfortunately this feature is not supported by Windows. Therefore, all printed symbols can not be erased on Windows.
 But on Windows 10, with the latest build (16257 and later) this feature was introduced.
 On how to enable ANSI Terminal Control for Python programs like SLogVIZ on Windows 10: `See this superuser answer
 <https://superuser.com/a/1300251>`_.
