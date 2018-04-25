@@ -1,0 +1,7 @@
+This plot has exactly the same axis as the **single timeline** plot, but here all loaded log files are displayed in one set of coordinates. Unfortunately, as it is visible in the first example, this may result in visual clutter and no form of information extraction at all. 
+
+.. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot5.png
+
+But, in some cases, the ``-r`` filter makes this plot useful for verifying that multiple file share a common timeline.
+
+.. image:: https://raw.githubusercontent.com/mariusfrinken/slogviz/assets/screenshot6.png
