@@ -22,7 +22,7 @@ The respective JSON file created with the argument `-j` set to 1:
                 "logfile_entry": {
                     "id": 1,
                     "origin_name": "t.log",
-                    "message": "event A\n",
+                    "message": "event A",
                     "structured_data": "Mar 23 22:17:40 hostA sourceA: event A",
                     "timestamp": {
                         "datetime": "2017-03-23T22:17:40+00:00"
