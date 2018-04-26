@@ -52,3 +52,48 @@ The respective JSON file created with the argument `-j` set to 1:
     }
 }
 ~~~
+
+
+The respective JSON file created with the argument `-j` set to 2, here the `structure_data` is always empty:
+~~~ 
+{
+    "logfile": {
+        "name": "t.log",
+        "lines": 2,
+        "type": "syslog",
+        "content": [
+            {
+                "logfile_entry": {
+                    "id": 1,
+                    "origin_name": "t.log",
+                    "message": "event A",
+                    "structured_data": "",
+                    "timestamp": {
+                        "datetime": "2017-03-23T22:17:40+00:00"
+                    },
+                    "hostname": "hostA",
+                    "source": "sourceA"
+                }
+            },
+            {
+                "logfile_entry": {
+                    "id": 2,
+                    "origin_name": "t.log",
+                    "message": "event A",
+                    "structured_data": "",
+                    "timestamp": {
+                        "datetime": "2017-03-23T23:17:47+00:00"
+                    },
+                    "hostname": "hostA",
+                    "source": "sourceD"
+                }
+            }
+        ],
+        "sources": [
+            "sourceA",
+            "sourceD"
+        ],
+        "structured_data": ""
+    }
+}
+~~~
