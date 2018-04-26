@@ -1,4 +1,4 @@
-When executing SLogVIZ with the ``-j``argument set to 1 or 2, all files given with the ``-f`` argument are parsed and saved as JSON files. SLogVIZ can then read in thes JSON files much faster in the future. 
+When executing SLogVIZ with the ``-j``argument set to 1 or 2, all files given with the ``-f`` argument are parsed and saved as JSON files. SLogVIZ can then read in these JSON files much faster in the future. 
 
 The different values of this argument specify, whether the whole data is saved or whether just the relevant data for SLogVIZ is saved.
 
