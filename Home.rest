@@ -12,7 +12,7 @@ The interactivity of the main loop of SLogVIZ is achieved with ANSI Control Sequ
 But on Windows 10, with the latest build (16257 and later) this feature was introduced.
 On how to enable ANSI Terminal Control for Python programs like SLogVIZ on Windows 10: `See this superuser answer
 <https://superuser.com/a/1300251>`_.
-Once this is done, ones has to slightly change the ``_delete_print()`` functions in ``core.py`` and ``plotter.py``.
+Once this is done, one has delete the ``if`` condition from the ``_delete_print()`` functions in ``core.py`` and ``plotter.py`` to use it.
 
 Style
 ############################ 
