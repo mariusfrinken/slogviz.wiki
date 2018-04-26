@@ -6,12 +6,9 @@ Here is an example:
 
 The plain syslog file:
 
-.. code-block:: bash
 
 Mar 23 22:17:40 hostA sourceA: event A
-
 Mar 23 22:17:41 hostA sourceC: event C
-
 Mar 23 22:17:42 hostA sourceB: event C
 Mar 23 22:17:42 hostA sourceB: event C
 Mar 23 22:17:53 hostA sourceB: event C
