@@ -10,7 +10,7 @@ For a detailed list of plots and examples, see the `Plots wiki page
 
 The interactivity of the main loop of SLogVIZ is achieved with ANSI Control Sequences. Unfortunately this feature is not supported by Windows. Therefore, all printed symbols can not be erased on Windows.
 But on Windows 10, with the latest build (16257 and later) this feature was introduced.
-On how to enable ANSI Terminal Control for Python programs like SLogVIZ on Windows 10: `See this superuser answer
+On how to enable ANSI Terminal Control for Python programs like SLogVIZ on Windows 10, see this ` superuser answer
 <https://superuser.com/a/1300251>`_.
 Once this is done, one has delete the ``if`` condition from the ``_delete_print()`` functions in ``core.py`` and ``plotter.py`` to use it.
 
