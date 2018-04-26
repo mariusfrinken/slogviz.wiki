@@ -5,11 +5,11 @@ The different values of this argument specify, whether the whole data is saved o
 Here is an example:
 
 The plain syslog file:
-
-
+~~~
 Mar 23 22:17:40 hostA sourceA: event A
 Mar 23 22:17:41 hostA sourceC: event C
 Mar 23 22:17:42 hostA sourceB: event C
 Mar 23 22:17:42 hostA sourceB: event C
 Mar 23 22:17:53 hostA sourceB: event C
 Mar 23 23:17:47 hostA sourceD: event A
+~~~
