@@ -16,4 +16,4 @@ Once this is done, one has delete the ``if`` condition from the ``_delete_print(
 
 Style
 ############################ 
-In this project, I used *tabs* for indentation. As one of my professor likes to say "I don't believe in numbers greater than 3", I personally find it irritating to see multiple spaces instead of one tab symbol in my code.
+In this project, I used *tabs* for indentation. As one of my professor likes to say "I don't believe in numbers greater than 3"; I personally find it irritating to see multiple spaces instead of one tab symbol in my code.
