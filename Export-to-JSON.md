@@ -54,7 +54,7 @@ The respective JSON file created with the argument `-j` set to 1:
 ~~~
 
 
-The respective JSON file created with the argument `-j` set to 2, here the `structure_data` is always empty:
+The respective JSON file created with the argument `-j` set to 2, here the `structured_data` is always empty:
 ~~~ 
 {
     "logfile": {
