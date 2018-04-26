@@ -7,9 +7,48 @@ Here is an example:
 The plain syslog file:
 ~~~
 Mar 23 22:17:40 hostA sourceA: event A
-Mar 23 22:17:41 hostA sourceC: event C
-Mar 23 22:17:42 hostA sourceB: event C
-Mar 23 22:17:42 hostA sourceB: event C
-Mar 23 22:17:53 hostA sourceB: event C
-Mar 23 23:17:47 hostA sourceD: event A
+Mar 23 23:17:47 hostA sourceD: event C
+~~~
+
+The respective JSON file created with the argument `-j` set to 1:
+~~~
+{
+    "logfile": {
+        "name": "t.log",
+        "lines": 2,
+        "type": "syslog",
+        "content": [
+            {
+                "logfile_entry": {
+                    "id": 1,
+                    "origin_name": "t.log",
+                    "message": "event A\n",
+                    "structured_data": "Mar 23 22:17:40 hostA sourceA: event A",
+                    "timestamp": {
+                        "datetime": "2017-03-23T22:17:40+00:00"
+                    },
+                    "hostname": "hostA",
+                    "source": "sourceA"
+                }
+            },
+            {
+                "logfile_entry": {
+                    "id": 2,
+                    "origin_name": "t.log",
+                    "message": "event A",
+                    "structured_data": "Mar 23 23:17:47 hostA sourceD: event A",
+                    "timestamp": {
+                        "datetime": "2017-03-23T23:17:47+00:00"
+                    },
+                    "hostname": "hostA",
+                    "source": "sourceD"
+                }
+            }
+        ],
+        "sources": [
+            "sourceA",
+            "sourceD"
+        ]
+    }
+}
 ~~~
